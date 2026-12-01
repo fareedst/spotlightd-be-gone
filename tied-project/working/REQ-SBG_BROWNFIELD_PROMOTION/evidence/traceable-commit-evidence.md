@@ -8,4 +8,4 @@
 | Feedback upstream | N/A (client brownfield; no `fb-*` capture) |
 | CHANGELOG | `./CHANGELOG.md` § 2026-12-01 |
 
-**Commit SHA:** `c35379f2192a3e7fd13c115dbf71d10fa9855709`
+**Commit SHA:** `95903e66a1e77e86efc3cf343f63dbf565d4d72f`

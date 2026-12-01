@@ -38,7 +38,7 @@ date: 2026-12-01
 |--------|--------|
 | Machine | `verification-evidence-manifest.v1.json`; `tied_verify` ok; envelope `blocking_gap_count: 0` |
 | Process | `close_out` gate allowed; `not-applicable-receipt.v1.json` |
-| Ledger | `evidence/traceable-commit-evidence.md`; commit `c35379f` |
+| Ledger | `evidence/traceable-commit-evidence.md`; commit `95903e6` |
 
 ## Advisory gate (pre_implementation)
 
