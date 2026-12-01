@@ -1,5 +1,7 @@
 /target
 **/target/sbg-sweep-test-*
+# Regenerable gate-runner spill (canonical evidence under tied-project/working/)
+/working/
 .DS_Store
 *.swp
 *.swo
