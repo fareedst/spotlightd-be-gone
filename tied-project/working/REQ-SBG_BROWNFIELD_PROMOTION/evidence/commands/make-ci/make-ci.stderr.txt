@@ -1,0 +1,13 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.13s
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.07s
+     Running unittests src/lib.rs (target/debug/deps/sbg_core-6e596630ccf85eb9)
+     Running unittests src/lib.rs (target/debug/deps/spotlightd_be_gone-333c06dcc73fae7d)
+     Running unittests src/main.rs (target/debug/deps/spotlightd_be_gone-35f87b044d1f51ea)
+     Running tests/cli_smoke.rs (target/debug/deps/cli_smoke-5b10a698bb0f56d6)
+     Running tests/gitignore_after_mark.rs (target/debug/deps/gitignore_after_mark-ba224b2cc4937096)
+     Running tests/support.rs (target/debug/deps/support-23103d5dddce7ddb)
+     Running tests/sweep_pipeline_apply.rs (target/debug/deps/sweep_pipeline_apply-f6c46cfb4e262cd5)
+     Running tests/sweep_pipeline_dry_run.rs (target/debug/deps/sweep_pipeline_dry_run-8d67514da9a3e99c)
+     Running tests/unmark_reversal.rs (target/debug/deps/unmark_reversal-64d9273c18b68fdb)
+   Doc-tests sbg_core
+   Doc-tests spotlightd_be_gone

@@ -1,2 +1,56 @@
-# Project requirements.yaml - add project-specific tokens here. Do not edit tied-bundle/.
-{}
+REQ-SBG_AUTOMATED_VERIFICATION:
+  detail_file: "requirements/REQ-SBG_AUTOMATED_VERIFICATION.yaml"
+  name: "Automated test verification"
+  status: "Implemented"
+REQ-SBG_BROWNFIELD_PROMOTION:
+  detail_file: "requirements/REQ-SBG_BROWNFIELD_PROMOTION.yaml"
+  name: "Brownfield V+R+A+I promotion"
+  status: "Implemented"
+REQ-SBG_CI:
+  detail_file: "requirements/REQ-SBG_CI.yaml"
+  name: "Hosted CI workflow"
+  status: "Planned"
+REQ-SBG_CLASSIFICATION:
+  detail_file: "requirements/REQ-SBG_CLASSIFICATION.yaml"
+  name: "Path classification"
+  status: "Implemented"
+REQ-SBG_CLI_SURFACE:
+  detail_file: "requirements/REQ-SBG_CLI_SURFACE.yaml"
+  name: "CLI commands"
+  status: "Implemented"
+REQ-SBG_GIT_LOCAL_EXCLUDE:
+  detail_file: "requirements/REQ-SBG_GIT_LOCAL_EXCLUDE.yaml"
+  name: "Git info/exclude integration"
+  status: "Implemented"
+REQ-SBG_LAUNCHAGENT:
+  detail_file: "requirements/REQ-SBG_LAUNCHAGENT.yaml"
+  name: "LaunchAgent install"
+  status: "Planned"
+REQ-SBG_MARKER_EXCLUSION:
+  detail_file: "requirements/REQ-SBG_MARKER_EXCLUSION.yaml"
+  name: "Spotlight marker exclusion"
+  status: "Implemented"
+REQ-SBG_ORCHESTRATION:
+  detail_file: "requirements/REQ-SBG_ORCHESTRATION.yaml"
+  name: "Sweep orchestration"
+  status: "Implemented"
+REQ-SBG_PERSISTENCE:
+  detail_file: "requirements/REQ-SBG_PERSISTENCE.yaml"
+  name: "Ledger and root persistence"
+  status: "Implemented"
+REQ-SBG_SPOTLIGHT_OBSERVED:
+  detail_file: "requirements/REQ-SBG_SPOTLIGHT_OBSERVED.yaml"
+  name: "Live Spotlight observation"
+  status: "Planned"
+REQ-SBG_SWEEP_PRUNE:
+  detail_file: "requirements/REQ-SBG_SWEEP_PRUNE.yaml"
+  name: "Directory sweep and prune"
+  status: "Implemented"
+REQ-SBG_TIED_CLIENT_BOUNDARY:
+  detail_file: "requirements/REQ-SBG_TIED_CLIENT_BOUNDARY.yaml"
+  name: "TIED client layout boundary"
+  status: "Implemented"
+REQ-SBG_USER_CONFIG:
+  detail_file: "requirements/REQ-SBG_USER_CONFIG.yaml"
+  name: "User configuration"
+  status: "Implemented"

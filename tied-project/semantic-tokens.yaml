@@ -1,2 +1,124 @@
-# Project semantic-tokens.yaml - add project-specific tokens here. Do not edit tied-bundle/.
-{}
+ARCH-SBG_CLI_LIBRARY_SPLIT:
+  description: "CLI library split"
+  token: "ARCH-SBG_CLI_LIBRARY_SPLIT"
+  type: "architecture"
+ARCH-SBG_CORE_PURE:
+  description: "Pure sbg-core boundary"
+  token: "ARCH-SBG_CORE_PURE"
+  type: "architecture"
+ARCH-SBG_MACOS_INTEGRATION:
+  description: "macOS integration modules"
+  token: "ARCH-SBG_MACOS_INTEGRATION"
+  type: "architecture"
+ARCH-SBG_ORCHESTRATION:
+  description: "Orchestration layer"
+  token: "ARCH-SBG_ORCHESTRATION"
+  type: "architecture"
+ARCH-SBG_TIED_CLIENT_LAYOUT:
+  description: "TIED client tree"
+  token: "ARCH-SBG_TIED_CLIENT_LAYOUT"
+  type: "architecture"
+ARCH-SBG_USER_STATE_LAYOUT:
+  description: "User state paths"
+  token: "ARCH-SBG_USER_STATE_LAYOUT"
+  type: "architecture"
+ARCH-SBG_WORKSPACE:
+  description: "Rust workspace layout"
+  token: "ARCH-SBG_WORKSPACE"
+  type: "architecture"
+IMPL-SBG_CLASSIFY:
+  description: "Path classify"
+  token: "IMPL-SBG_CLASSIFY"
+  type: "implementation"
+IMPL-SBG_CLI_ENTRY:
+  description: "CLI entry"
+  token: "IMPL-SBG_CLI_ENTRY"
+  type: "implementation"
+IMPL-SBG_CONFIG_LOAD:
+  description: "Config load"
+  token: "IMPL-SBG_CONFIG_LOAD"
+  type: "implementation"
+IMPL-SBG_GIT_EXCLUDE:
+  description: "Git info exclude"
+  token: "IMPL-SBG_GIT_EXCLUDE"
+  type: "implementation"
+IMPL-SBG_LAUNCHAGENT_INSTALL:
+  description: "LaunchAgent install"
+  token: "IMPL-SBG_LAUNCHAGENT_INSTALL"
+  type: "implementation"
+IMPL-SBG_MARKER:
+  description: "Spotlight marker I/O"
+  token: "IMPL-SBG_MARKER"
+  type: "implementation"
+IMPL-SBG_ORCHESTRATION:
+  description: "Orchestration API"
+  token: "IMPL-SBG_ORCHESTRATION"
+  type: "implementation"
+IMPL-SBG_PERSISTENCE:
+  description: "Ledger persistence"
+  token: "IMPL-SBG_PERSISTENCE"
+  type: "implementation"
+IMPL-SBG_RULES:
+  description: "Exclusion rules"
+  token: "IMPL-SBG_RULES"
+  type: "implementation"
+IMPL-SBG_SWEEP_WALK:
+  description: "Sweep walk collector"
+  token: "IMPL-SBG_SWEEP_WALK"
+  type: "implementation"
+REQ-SBG_AUTOMATED_VERIFICATION:
+  description: "Automated test verification"
+  token: "REQ-SBG_AUTOMATED_VERIFICATION"
+  type: "requirement"
+REQ-SBG_BROWNFIELD_PROMOTION:
+  description: "Brownfield V+R+A+I promotion parent"
+  token: "REQ-SBG_BROWNFIELD_PROMOTION"
+  type: "requirement"
+REQ-SBG_CI:
+  description: "Hosted CI (deferred)"
+  token: "REQ-SBG_CI"
+  type: "requirement"
+REQ-SBG_CLASSIFICATION:
+  description: "Path classification"
+  token: "REQ-SBG_CLASSIFICATION"
+  type: "requirement"
+REQ-SBG_CLI_SURFACE:
+  description: "CLI surface"
+  token: "REQ-SBG_CLI_SURFACE"
+  type: "requirement"
+REQ-SBG_GIT_LOCAL_EXCLUDE:
+  description: "Git info exclude integration"
+  token: "REQ-SBG_GIT_LOCAL_EXCLUDE"
+  type: "requirement"
+REQ-SBG_LAUNCHAGENT:
+  description: "LaunchAgent install (deferred)"
+  token: "REQ-SBG_LAUNCHAGENT"
+  type: "requirement"
+REQ-SBG_MARKER_EXCLUSION:
+  description: "Spotlight marker exclusion"
+  token: "REQ-SBG_MARKER_EXCLUSION"
+  type: "requirement"
+REQ-SBG_ORCHESTRATION:
+  description: "Sweep orchestration"
+  token: "REQ-SBG_ORCHESTRATION"
+  type: "requirement"
+REQ-SBG_PERSISTENCE:
+  description: "Ledger and root persistence"
+  token: "REQ-SBG_PERSISTENCE"
+  type: "requirement"
+REQ-SBG_SPOTLIGHT_OBSERVED:
+  description: "Live Spotlight observation (deferred)"
+  token: "REQ-SBG_SPOTLIGHT_OBSERVED"
+  type: "requirement"
+REQ-SBG_SWEEP_PRUNE:
+  description: "Directory sweep and prune"
+  token: "REQ-SBG_SWEEP_PRUNE"
+  type: "requirement"
+REQ-SBG_TIED_CLIENT_BOUNDARY:
+  description: "TIED client layout boundary"
+  token: "REQ-SBG_TIED_CLIENT_BOUNDARY"
+  type: "requirement"
+REQ-SBG_USER_CONFIG:
+  description: "User configuration"
+  token: "REQ-SBG_USER_CONFIG"
+  type: "requirement"

@@ -1,0 +1,20 @@
+IMPL-SBG_CLASSIFY:
+  code_locations:
+    files:
+      - description: "classify and Verdict"
+        path: "crates/sbg-core/src/classify.rs"
+  cross_references:
+    - "ARCH-SBG_CORE_PURE"
+    - "REQ-SBG_CLASSIFICATION"
+  decision: "classify(path, rules) -> Verdict with exclude/prune/none action."
+  implementation_approach:
+    details:
+      - "Match path segments against Rules"
+    summary: "Rule-driven path classification"
+  metadata:
+    last_updated:
+      author: "build-plan"
+      date: "2026-12-01"
+      reason: "Brownfield retrofit"
+  name: "Path classify"
+  status: "Active"

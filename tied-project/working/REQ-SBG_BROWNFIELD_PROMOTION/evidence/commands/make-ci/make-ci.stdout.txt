@@ -1,0 +1,110 @@
+cargo fmt --all -- --check
+cargo clippy --workspace --all-targets -- -D warnings
+cargo test --workspace
+
+running 17 tests
+test roots::tests::remove_works ... ok
+test rules::tests::invalid_glob_errors ... ok
+test roots::tests::add_dedups_nested_roots ... ok
+test roots::tests::load_empty_file ... ok
+test roots::tests::save_load_round_trip ... ok
+test ledger::tests::skips_corrupt_line_and_blanks ... ok
+test ledger::tests::round_trip_append_and_read ... ok
+test rules::tests::protect_glob_matches ... ok
+test classify::tests::rust_target_is_build ... ok
+test classify::tests::dependencies_are_excluded ... ok
+test classify::tests::protected_beats_everything ... ok
+test rules::tests::junk_glob_matches ... ok
+test classify::tests::caches_detected_by_path_segment ... ok
+test classify::tests::source_dirs_are_unknown ... ok
+test classify::tests::configured_glob_fallback ... ok
+test classify::tests::git_internals_detected ... ok
+test classify::tests::tmp_and_var_folders ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 17 tests
+test install::tests::plist_xml_includes_resweep_and_interval ... ok
+test config::tests::defaults_have_globs_and_user_paths ... ok
+test marker::tests::would_mark_when_not_apply ... ok
+test gitignore::tests::ensure_excluded_none_outside_repo ... ok
+test config::tests::toml_round_trips ... ok
+test config::tests::load_missing_and_invalid ... ok
+test marker::tests::already_marked_is_idempotent ... ok
+test marker::tests::marked_creates_file_and_ledger ... ok
+test gitignore::tests::resolves_gitdir_file_indirection ... ok
+would     /Users/fareed/Documents/dev/rust/spotlightd-be-gone/crates/sbg/target/sbg-orch-dry-69271/proj/node_modules  [dependency] dependency directory `node_modules`
+test marker::tests::unmark_removes_and_records ... ok
+test gitignore::tests::ensure_excluded_idempotent ... ok
+test gitignore::tests::finds_repo_and_writes_exclude_once ... ok
+excluded  /Users/fareed/Documents/dev/rust/spotlightd-be-gone/crates/sbg/target/sbg-orch-apply-69271/proj/node_modules  [dependency] dependency directory `node_modules`
+
+1 newly excluded, 0 already excluded, 0 failed
+test sweep::tests::skips_symlink_dirs ... ok
+test orchestration::tests::dry_run_increments_would_not_marked ... ok
+test sweep::tests::collect_finds_and_prunes ... ok
+test orchestration::tests::apply_writes_marker_and_registry ... ok
+test sweep::tests::protected_not_descended ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 2 tests
+test cli_help_succeeds ... ok
+test cli_sweep_dry_run_fixture ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+
+
+running 1 test
+git version 2.54.0 (Apple Git-157)
+test mark_updates_git_info_exclude ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 1 test
+excluded  /Users/fareed/Documents/dev/rust/spotlightd-be-gone/crates/sbg/target/sbg-comp-apply-69289/proj/node_modules  [dependency] dependency directory `node_modules`
+
+1 newly excluded, 0 already excluded, 0 failed
+test apply_writes_markers_ledger_and_roots ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+
+running 1 test
+would     /Users/fareed/Documents/dev/rust/spotlightd-be-gone/crates/sbg/target/sbg-comp-dry-69290/proj/node_modules  [dependency] dependency directory `node_modules`
+
+1 would be excluded, 0 already excluded (dry-run)
+test dry_run_leaves_disk_clean ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+
+running 1 test
+test unmark_removes_marker_and_records_source ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+ci: all green

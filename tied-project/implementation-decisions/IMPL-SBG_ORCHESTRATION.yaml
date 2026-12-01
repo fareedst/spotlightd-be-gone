@@ -1,0 +1,16 @@
+IMPL-SBG_ORCHESTRATION:
+  code_locations:
+    files:
+      - description: "sweep, resweep, run_over"
+        path: "crates/sbg/src/orchestration.rs"
+  cross_references:
+    - "ARCH-SBG_ORCHESTRATION"
+    - "REQ-SBG_ORCHESTRATION"
+  decision: "sweep/resweep/status/list/unmark/forget-root compose config, ledger, sweep, marker."
+  metadata:
+    last_updated:
+      author: "build-plan"
+      date: "2026-12-01"
+      reason: "Brownfield retrofit"
+  name: "Orchestration API"
+  status: "Active"

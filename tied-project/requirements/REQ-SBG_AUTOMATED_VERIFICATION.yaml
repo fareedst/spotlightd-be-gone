@@ -1,0 +1,20 @@
+REQ-SBG_AUTOMATED_VERIFICATION:
+  category: "Non-Functional"
+  description: "Cargo test suite and make ci enforce behavior (40 tests, MSRV 1.96)."
+  name: "Automated test verification"
+  priority: "P0"
+  rationale:
+    benefits:
+      - "CI-ready workspace"
+    problems_solved:
+      - "Untested refactors"
+    why: "Regression safety for brownfield promotion"
+  related_requirements:
+    depends_on:
+      - "REQ-SBG_BROWNFIELD_PROMOTION"
+  satisfaction_criteria:
+    - criterion: "make ci passes fmt, clippy -D warnings, all tests"
+  status: "Implemented"
+  validation_criteria:
+    - coverage: "40 unit/integration tests"
+      method: "make ci"

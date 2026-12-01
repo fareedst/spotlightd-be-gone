@@ -1,0 +1,109 @@
+{
+  "artifacts": [
+    {
+      "content_hash": "sha256:3862d1636219ecf5ee53dabcf0725ab04498aae2b312cbc3722dd86adc5cf30f",
+      "kind": "request_evidence_envelope",
+      "path": "tied-project/working/REQ-SBG_BROWNFIELD_PROMOTION/evidence/request-evidence-envelope.v1.json",
+      "phase": null,
+      "proof_boundaries": [
+        "artifact_presence_only"
+      ],
+      "schema_version": "request-evidence-envelope.v1",
+      "status": "present"
+    },
+    {
+      "content_hash": "sha256:646686586c143559c2fae802e8c5425888beb79ad8c6d4b323306301bd4e83b1",
+      "kind": "not_applicable_receipt",
+      "path": "tied-project/working/REQ-SBG_BROWNFIELD_PROMOTION/evidence/not-applicable-receipt.v1.json",
+      "phase": null,
+      "proof_boundaries": [
+        "artifact_presence_only"
+      ],
+      "schema_version": "not-applicable-receipt.v1",
+      "status": "present"
+    },
+    {
+      "content_hash": "sha256:711dfac2ea3f415f6c6c91ac215bdd2a0b0187e00fd03cf200a877e34ae4fe87",
+      "kind": "checklist_tracker",
+      "path": "tied-project/working/REQ-SBG_BROWNFIELD_PROMOTION/agent-req-implementation-checklist.yaml",
+      "phase": null,
+      "proof_boundaries": [
+        "tracker_disposition_only"
+      ],
+      "schema_version": null,
+      "status": "present"
+    },
+    {
+      "content_hash": "sha256:8a2a0b40edefe6d7a474936eb4bcaa28433093d3f9d77093c89ac31cf728a008",
+      "kind": "verification_evidence_manifest",
+      "path": "tied-project/working/REQ-SBG_BROWNFIELD_PROMOTION/evidence/verification-evidence-manifest.v1.json",
+      "phase": null,
+      "proof_boundaries": [
+        "artifact_presence_only"
+      ],
+      "schema_version": "verification-evidence-manifest.v1",
+      "status": "present"
+    },
+    {
+      "content_hash": "sha256:a809cb7c1d1dba016be384f62b15e069946dd00fda4a1994e6ebef5a858c185c",
+      "kind": "citdp_record",
+      "path": "tied-project/working/REQ-SBG_BROWNFIELD_PROMOTION/CITDP-REQ-SBG_BROWNFIELD_PROMOTION.yaml",
+      "phase": null,
+      "proof_boundaries": [
+        "citdp_snapshot_only"
+      ],
+      "schema_version": null,
+      "status": "present"
+    },
+    {
+      "content_hash": "sha256:c3299ba615e96e4b7f489cd31fe5c369f3c610d69cfa327c251fd1025d4c2384",
+      "kind": "checklist_gate_receipt",
+      "path": "tied-bundle/working/REQ-SBG_BROWNFIELD_PROMOTION/gates/close_out-2026-12-01T23-39-21-735Z.json",
+      "phase": "close_out",
+      "proof_boundaries": [
+        "gate_decision_only"
+      ],
+      "schema_version": "checklist-gate-receipt.v1",
+      "status": "present"
+    },
+    {
+      "content_hash": "sha256:cf36cad27c23c82e23f395c14966a19ca1ed3a4f74801472086fe1dbcdbeedc1",
+      "kind": "unknown",
+      "path": "tied-project/working/REQ-SBG_BROWNFIELD_PROMOTION/evidence/session-handoff.md",
+      "phase": null,
+      "proof_boundaries": [
+        "discovery_only"
+      ],
+      "schema_version": null,
+      "status": "present"
+    }
+  ],
+  "cross_links": {
+    "citdp_path": "tied-project/working/REQ-SBG_BROWNFIELD_PROMOTION/CITDP-REQ-SBG_BROWNFIELD_PROMOTION.yaml",
+    "evidence_chain_profile_path": null,
+    "tracker_hash": "sha256:f0422fdc97e6f4ec583d9d133c4603675eaff322083450e821281330d4d8a7a3",
+    "tracker_path": "tied-project/working/REQ-SBG_BROWNFIELD_PROMOTION/agent-req-implementation-checklist.yaml"
+  },
+  "envelope_meta": {
+    "generated_at": "2026-12-01T23:39:21.739Z",
+    "generator": "request_evidence_envelope_patch",
+    "revision": 2
+  },
+  "gaps": [],
+  "identity": {
+    "depth_tier": "minimal",
+    "gate_policy": "advisory",
+    "methodology_snapshot_id": "4.3.0",
+    "project_id": "ce209d57515de3f5",
+    "request_token": "REQ-SBG_BROWNFIELD_PROMOTION"
+  },
+  "runs": [
+    {
+      "generator": "persistGateDecisionReceipt",
+      "phase": "close_out",
+      "run_id": "close-out-sbg-brownfield-2026-12-01",
+      "started_at": null
+    }
+  ],
+  "schema_version": "request-evidence-envelope.v1"
+}

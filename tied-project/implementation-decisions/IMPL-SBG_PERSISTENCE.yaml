@@ -1,0 +1,23 @@
+IMPL-SBG_PERSISTENCE:
+  code_locations:
+    files:
+      - description: "Ledger load/save"
+        path: "crates/sbg-core/src/ledger.rs"
+      - description: "RootRegistry"
+        path: "crates/sbg-core/src/roots.rs"
+  cross_references:
+    - "ARCH-SBG_CORE_PURE"
+    - "ARCH-SBG_USER_STATE_LAYOUT"
+    - "REQ-SBG_PERSISTENCE"
+  decision: "Ledger JSON file and RootRegistry track marked paths and sweep roots."
+  implementation_approach:
+    details:
+      - "Paths via config helpers"
+    summary: "Serde-backed user state"
+  metadata:
+    last_updated:
+      author: "build-plan"
+      date: "2026-12-01"
+      reason: "Brownfield retrofit"
+  name: "Ledger and roots persistence"
+  status: "Active"

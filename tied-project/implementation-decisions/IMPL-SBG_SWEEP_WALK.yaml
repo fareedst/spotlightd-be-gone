@@ -1,0 +1,21 @@
+IMPL-SBG_SWEEP_WALK:
+  code_locations:
+    files:
+      - description: "collect and Hit"
+        path: "crates/sbg/src/sweep.rs"
+  cross_references:
+    - "ARCH-SBG_CORE_PURE"
+    - "ARCH-SBG_ORCHESTRATION"
+    - "REQ-SBG_SWEEP_PRUNE"
+  decision: "collect(root, rules) walks tree and returns Hits without descending into pruned dirs."
+  implementation_approach:
+    details:
+      - "Invokes classify per entry"
+    summary: "Filesystem walk with classification"
+  metadata:
+    last_updated:
+      author: "build-plan"
+      date: "2026-12-01"
+      reason: "Brownfield retrofit"
+  name: "Sweep walk collector"
+  status: "Active"

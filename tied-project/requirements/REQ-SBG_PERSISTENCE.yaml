@@ -1,0 +1,19 @@
+REQ-SBG_PERSISTENCE:
+  category: "Functional"
+  description: "Persist marked paths and configured sweep roots across runs."
+  name: "Ledger and root persistence"
+  priority: "P1"
+  rationale:
+    benefits:
+      - "Durable user state"
+    problems_solved:
+      - "Lost exclusion state"
+    why: "Resweep and list without re-scanning discovery"
+  related_requirements:
+    depends_on:
+      - "REQ-SBG_BROWNFIELD_PROMOTION"
+  satisfaction_criteria:
+    - criterion: "ledger load/save round-trips entries"
+  status: "Implemented"
+  validation_criteria:
+    - method: "ledger.rs and roots.rs tests"

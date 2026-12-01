@@ -1,0 +1,19 @@
+ARCH-SBG_ORCHESTRATION:
+  cross_references:
+    - "REQ-SBG_MARKER_EXCLUSION"
+    - "REQ-SBG_ORCHESTRATION"
+    - "REQ-SBG_SWEEP_PRUNE"
+  decision: "orchestration.rs owns run_over, sweep/resweep, status; tolerates per-root errors while aggregating stats."
+  implementation_approach:
+    details:
+      - "dry_run vs apply"
+      - "resolve_sweep_roots"
+    summary: "orchestration.rs coordinates sweep + marker + ledger"
+  name: "Orchestration layer"
+  rationale:
+    benefits:
+      - "One Stats model"
+    problems_solved:
+      - "Scattered command logic"
+    why: "Central workflow semantics"
+  status: "Active"

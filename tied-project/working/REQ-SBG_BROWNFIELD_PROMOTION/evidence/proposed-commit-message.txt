@@ -1,0 +1,3 @@
+Elevate brownfield product traceability into tied-project (REQ-SBG_BROWNFIELD_PROMOTION).
+
+Populate REQ/ARCH/IMPL indexes and pseudo-code from EDPC and existing tests; add verification manifest and close-out evidence. Update DEVELOPER_MIRROR for non-empty product TIED indexes. No CLI behavior change.

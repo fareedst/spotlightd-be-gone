@@ -1,0 +1,56 @@
+# Feature tracker fragment — merge with master checklist at build-plan
+request_token: REQ-SBG_BROWNFIELD_PROMOTION
+plan_phase: pre-implementation
+depth_tier: minimal
+gate_policy: advisory
+brownfield_intent_elevation:
+  mode: pilot
+  source_engagement: REQ-TIED_EDPC_COMPREHENSION
+entry_scenario: "Change to existing system — TIED indexes empty; product implemented"
+citdp_path: tied-project/working/REQ-SBG_BROWNFIELD_PROMOTION/CITDP-REQ-SBG_BROWNFIELD_PROMOTION.yaml
+plan_path: tied-project/working/REQ-SBG_BROWNFIELD_PROMOTION/PLAN.md
+execution_evidence:
+  request: REQ-SBG_BROWNFIELD_PROMOTION
+  completed:
+    - translate-sponsor-intent
+    - change-definition
+    - impact-discovery
+    - risk-assessment
+  close_out_evidence:
+    date: null
+    deferred: []
+    gates: {}
+steps:
+  - slug: translate-sponsor-intent
+    tracking:
+      disposition: completed
+      evidence_refs:
+        - kind: file_path
+          path: tied-project/working/REQ-SBG_BROWNFIELD_PROMOTION/PLAN.md
+  - slug: change-definition
+    tracking:
+      disposition: completed
+      evidence_refs:
+        - kind: file_path
+          path: tied-project/working/REQ-SBG_BROWNFIELD_PROMOTION/CITDP-REQ-SBG_BROWNFIELD_PROMOTION.yaml
+  - slug: impact-discovery
+    tracking:
+      disposition: completed
+  - slug: risk-assessment
+    tracking:
+      disposition: completed
+      evidence_refs:
+        - kind: file_path
+          path: tied-project/working/REQ-SBG_BROWNFIELD_PROMOTION/CITDP-REQ-SBG_BROWNFIELD_PROMOTION.yaml
+  - slug: sub-adversarial-inquiry-pass
+    tracking:
+      disposition: not_applicable
+      rationale: >-
+        depth_tier minimal; manual counterexamples and falsification questions
+        recorded in CITDP risk_analysis.adversarial_inquiry; no MCP inquiry run.
+  - slug: test-strategy
+    tracking:
+      disposition: completed
+      evidence_refs:
+        - kind: file_path
+          path: tied-project/working/REQ-SBG_BROWNFIELD_PROMOTION/test-strategy.md

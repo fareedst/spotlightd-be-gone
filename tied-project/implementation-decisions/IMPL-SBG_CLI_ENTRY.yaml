@@ -1,0 +1,16 @@
+IMPL-SBG_CLI_ENTRY:
+  code_locations:
+    files:
+      - description: "CLI entry"
+        path: "crates/sbg/src/main.rs"
+  cross_references:
+    - "ARCH-SBG_CLI_LIBRARY_SPLIT"
+    - "REQ-SBG_CLI_SURFACE"
+  decision: "main.rs parses clap subcommands and delegates to orchestration."
+  metadata:
+    last_updated:
+      author: "build-plan"
+      date: "2026-12-01"
+      reason: "Brownfield retrofit"
+  name: "CLI entry"
+  status: "Active"

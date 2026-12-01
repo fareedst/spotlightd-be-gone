@@ -10,7 +10,7 @@ For install, commands, and day-to-day usage, keep using the [README](../README.m
 
 **What this is:** a single maintainer brief with diagrams so you can see the whole system and what happened after your user-level redesign landed on `origin/main`.
 
-**What “TIED mirror” means here:** a structured way to *read* a codebase—intent → structure → behavior → evidence → planning folders. It does **not** mean this CLI has been rewritten into formal requirements documents. The product TIED index [`tied-project/requirements.yaml`](../tied-project/requirements.yaml) is intentionally empty (`{}`).
+**What “TIED mirror” means here:** a structured way to *read* a codebase—intent → structure → behavior → evidence → planning folders. As of **2026-12-01**, brownfield promotion [`REQ-SBG_BROWNFIELD_PROMOTION`](../tied-project/requirements/REQ-SBG_BROWNFIELD_PROMOTION.yaml) populated product REQ/ARCH/IMPL indexes under [`tied-project/`](../tied-project/) (retroactive pseudo-code; no CLI rewrite). Deferred domains (`REQ-SBG_LAUNCHAGENT`, `REQ-SBG_SPOTLIGHT_OBSERVED`, `REQ-SBG_CI`) remain **Planned** stubs.
 
 **What this is not:** a replacement README, an AGENTS.md assignment, or a claim that every design choice was re-derived from new REQ tokens.
 
@@ -245,7 +245,7 @@ Baseline before the test wave was **19** unit tests; Layer B roughly doubled cov
 
 ### Meta (not user-facing)
 
-- `tied-project/` installed for methodology and agent plans; product YAML indexes remain empty (see §9).
+- `tied-project/` holds methodology, agent plans, and **product** `REQ-SBG_*` / `ARCH-SBG_*` / `IMPL-SBG_*` tokens (see §9).
 
 ---
 
@@ -261,7 +261,7 @@ TIED (in this repo) is mostly **infrastructure for structured work**, not a rein
 | Evidence | What we can run to gain confidence | 40 tests, `make ci` |
 | Meta | How follow-on work was tracked | `tied-project/non-tied-plans/`, this document |
 
-No product REQ/ARCH/IMPL stack has been authored for the CLI; the mirror stops at evidence + planning folders.
+Product traceability for the CLI lives in [`tied-project/requirements.yaml`](../tied-project/requirements.yaml) under the `REQ-SBG_*` family (parent: `REQ-SBG_BROWNFIELD_PROMOTION`). Methodology tokens remain in read-only [`tied-bundle/`](../tied-bundle/).
 
 ---
 
@@ -277,7 +277,7 @@ flowchart TB
   end
   subgraph client [tied_project_client]
     Plans[non_tied_plans]
-    EmptyIdx[empty requirements_yaml]
+    ProductIdx[REQ_SBG_product_indexes]
     Working[working_EDPC_comprehension]
   end
   subgraph methodology [tied_bundle_read_only]
@@ -290,7 +290,7 @@ flowchart TB
 
 - **`crates/`** — the tool users install and run.
 - **`tied-project/non-tied-plans/`** — scoped plans (e.g. test coverage, this developer mirror); not runtime code.
-- **`tied-project/requirements.yaml`** — empty on purpose for product tokens today.
+- **`tied-project/requirements.yaml`** — **14** product `REQ-SBG_*` records (+ inherited methodology merge at read time).
 - **`tied-bundle/`** — inherited methodology; refreshed by `tied-install.sh`; **not edited** for product features in normal client workflow.
 
 ---
@@ -346,7 +346,7 @@ Evidence from client comprehension work; test count updated to current workspace
 | CL-SBG-003 | Protect globs win | `classify.rs`, unit + sweep tests |
 | CL-SBG-004 | Unit tests in tree | `#[cfg(test)]` modules |
 | CL-SBG-005 | Workspace tests pass | **40/40**, `make ci`, rustc 1.96 |
-| CL-TIED-001 | Empty product TIED indexes | `tied-project/requirements.yaml` |
+| CL-TIED-001 | Product TIED indexes populated (brownfield) | `tied-project/requirements.yaml`, `REQ-SBG_BROWNFIELD_PROMOTION` |
 | CL-TIED-002 | Linked methodology hub | `tied-bundle/` |
 
 ### Further reading

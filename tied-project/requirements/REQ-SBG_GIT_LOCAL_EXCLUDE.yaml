@@ -1,0 +1,20 @@
+REQ-SBG_GIT_LOCAL_EXCLUDE:
+  category: "Functional"
+  description: "Add marker paths to repo .git/info/exclude when inside a git work tree."
+  name: "Git info/exclude integration"
+  priority: "P1"
+  rationale:
+    benefits:
+      - "Local-only git hygiene"
+    problems_solved:
+      - "Accidental commits of markers"
+    why: "Keep markers out of git status noise"
+  related_requirements:
+    depends_on:
+      - "REQ-SBG_BROWNFIELD_PROMOTION"
+      - "REQ-SBG_MARKER_EXCLUSION"
+  satisfaction_criteria:
+    - criterion: "ensure_excluded updates info/exclude idempotently"
+  status: "Implemented"
+  validation_criteria:
+    - method: "gitignore.rs tests"

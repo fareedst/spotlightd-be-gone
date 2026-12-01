@@ -1,0 +1,16 @@
+IMPL-SBG_CONFIG_LOAD:
+  code_locations:
+    files:
+      - description: "Config, default paths"
+        path: "crates/sbg/src/config.rs"
+  cross_references:
+    - "ARCH-SBG_USER_STATE_LAYOUT"
+    - "REQ-SBG_USER_CONFIG"
+  decision: "Load Config TOML and expose home/state path helpers."
+  metadata:
+    last_updated:
+      author: "build-plan"
+      date: "2026-12-01"
+      reason: "Brownfield retrofit"
+  name: "Config load"
+  status: "Active"

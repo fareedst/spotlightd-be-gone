@@ -15,6 +15,7 @@ The refreshable TIED vocabulary catalog is [`../../tied-bundle/vocab/domain-refe
 | Priority | Document | Scope |
 |----------|----------|-------|
 | — | [`developer-mirror.md`](developer-mirror.md) | Maintainer mirror doc concept and deliverable path |
+| — | [`sbg-product-tokens.md`](sbg-product-tokens.md) | REQ-SBG / ARCH-SBG / IMPL-SBG naming and brownfield status labels |
 
 ## Ownership
 

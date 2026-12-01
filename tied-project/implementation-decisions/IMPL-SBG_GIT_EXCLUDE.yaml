@@ -1,0 +1,16 @@
+IMPL-SBG_GIT_EXCLUDE:
+  code_locations:
+    files:
+      - description: "git_dir_for, ensure_excluded"
+        path: "crates/sbg/src/gitignore.rs"
+  cross_references:
+    - "ARCH-SBG_MACOS_INTEGRATION"
+    - "REQ-SBG_GIT_LOCAL_EXCLUDE"
+  decision: "ensure_excluded locates .git and appends marker path to info/exclude."
+  metadata:
+    last_updated:
+      author: "build-plan"
+      date: "2026-12-01"
+      reason: "Brownfield retrofit"
+  name: "Git info exclude"
+  status: "Active"

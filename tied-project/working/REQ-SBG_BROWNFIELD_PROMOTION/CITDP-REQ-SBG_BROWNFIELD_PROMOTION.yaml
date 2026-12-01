@@ -1,0 +1,113 @@
+schema_version: citdp.v1
+record_identity:
+  change_request_id: REQ-SBG_BROWNFIELD_PROMOTION
+  recorded_at: "2026-12-01"
+  title: "Brownfield elevation of spotlightd-be-gone into tied-project V+R+A+I"
+change_definition:
+  current_behavior: >-
+    Product behavior documented in README and code; tied-project REQ/ARCH/IMPL
+    indexes empty.
+  desired_behavior: >-
+    Project V+R+A+I populated from EDPC claims and tests; retroactive IMPL pseudo-code.
+  non_goals:
+    - New product features
+    - Live Spotlight or launchd observation
+    - Editing tied-bundle methodology
+  success_criteria:
+    - tied_validate_consistency passes after build-plan
+    - Deferred REQs state verification gaps
+  unchanged_behavior: >-
+    spotlightd-be-gone CLI behavior unchanged unless traceability review finds doc bug.
+risk_analysis:
+  adversarial_inquiry:
+    depth_tier: minimal
+    gate_policy: advisory
+    assurance_profile: baseline-functional
+    research_profile: integrated-agent
+    rationale: >-
+      Documentation and traceability only; no behavior-changing implementation in scope.
+    eligibility_triggers_matched: []
+    prior_depth_tier: null
+    counterexamples:
+      - >-
+        Filling tied-project YAML does not alter spotlightd-be-gone runtime;
+        wrong traceability could mis-document behavior.
+      - >-
+        Deferred REQ-SBG_LAUNCHAGENT must not be read as live launchd verification.
+    falsification_questions:
+      - What workspace test would fail if protect_globs ceased to win over junk globs?
+      - Would tied_validate_consistency fail if an ARCH referenced a missing REQ?
+    disconfirming_observations:
+      - EDPC tier source_static never executed launchctl or Spotlight APIs
+    evidence_references:
+      - tied-project/working/REQ-SBG_BROWNFIELD_PROMOTION/PLAN.md
+      - tied-project/working/REQ-SBG_BROWNFIELD_PROMOTION/CITDP-REQ-SBG_BROWNFIELD_PROMOTION.yaml
+      - docs/DEVELOPER_MIRROR.md
+  quality_evidence_matrix:
+    - applicability: applicable
+      attribute: baseline-functional
+      command_or_test: "make ci"
+      evidence_method: automated
+      limitation: rustc 1.96 on PATH required
+      owner: build-plan
+      rationale: Existing 40 tests; promotion does not change product logic
+      result: pending
+      risk: low
+      threshold: all tests pass
+      waiver:
+        required: "false"
+  risks:
+    - id: R-001
+      text: Token sprawl vs mirror readability
+      mitigation: Consolidated 14 REQs per refine-plan matrix
+    - id: R-002
+      text: Stale CL-SBG-005 in EDPC JSON
+      mitigation: REQ-SBG_AUTOMATED_VERIFICATION cites 40/40
+    - id: R-003
+      text: Wrong MCP writable_root
+      mitigation: Fix project-identity in build bootstrap
+  residual_risk:
+    summary: Deferred live verification for Spotlight and LaunchAgent
+    owner: sponsor
+    expiry: "2026-06-01"
+impact_analysis:
+  modules_or_boundaries: "crates/sbg-core, crates/sbg, tied-project/"
+  tied_tokens_new:
+    - REQ-SBG_BROWNFIELD_PROMOTION
+    - REQ-SBG_MARKER_EXCLUSION
+    - REQ-SBG_CLASSIFICATION
+    - REQ-SBG_SWEEP_PRUNE
+    - REQ-SBG_PERSISTENCE
+    - REQ-SBG_GIT_LOCAL_EXCLUDE
+    - REQ-SBG_CLI_SURFACE
+    - REQ-SBG_USER_CONFIG
+    - REQ-SBG_ORCHESTRATION
+    - REQ-SBG_LAUNCHAGENT
+    - REQ-SBG_SPOTLIGHT_OBSERVED
+    - REQ-SBG_AUTOMATED_VERIFICATION
+    - REQ-SBG_CI
+    - REQ-SBG_TIED_CLIENT_BOUNDARY
+    - ARCH-SBG_WORKSPACE
+    - ARCH-SBG_CORE_PURE
+    - ARCH-SBG_CLI_LIBRARY_SPLIT
+    - ARCH-SBG_USER_STATE_LAYOUT
+    - ARCH-SBG_ORCHESTRATION
+    - ARCH-SBG_MACOS_INTEGRATION
+    - ARCH-SBG_TIED_CLIENT_LAYOUT
+    - IMPL-SBG_CLASSIFY
+    - IMPL-SBG_RULES
+    - IMPL-SBG_PERSISTENCE
+    - IMPL-SBG_SWEEP_WALK
+    - IMPL-SBG_MARKER
+    - IMPL-SBG_GIT_EXCLUDE
+    - IMPL-SBG_ORCHESTRATION
+    - IMPL-SBG_CONFIG_LOAD
+    - IMPL-SBG_LAUNCHAGENT_INSTALL
+    - IMPL-SBG_CLI_ENTRY
+test_strategy:
+  summary: See test-strategy.md — promotion gates T-001..T-006; no new RED tests by default.
+tdd_sequence:
+  summary: N/A — brownfield retrofit; existing 40 tests remain green.
+brownfield_intent_elevation:
+  mode: pilot
+  parent_engagement: REQ-TIED_EDPC_COMPREHENSION

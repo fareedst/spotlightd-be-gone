@@ -1,0 +1,18 @@
+ARCH-SBG_CLI_LIBRARY_SPLIT:
+  cross_references:
+    - "REQ-SBG_CLI_SURFACE"
+    - "REQ-SBG_ORCHESTRATION"
+  decision: "main.rs parses CLI; lib.rs re-exports orchestration and submodules for integration tests."
+  implementation_approach:
+    details:
+      - "crates/sbg/src/lib.rs"
+      - "crates/sbg/src/main.rs"
+    summary: "Thin main, fat lib"
+  name: "CLI vs library split"
+  rationale:
+    benefits:
+      - "cli_smoke + lib tests"
+    problems_solved:
+      - "Binary-only testing"
+    why: "Integration tests call library API"
+  status: "Active"

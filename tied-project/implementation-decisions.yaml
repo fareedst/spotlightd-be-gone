@@ -1,2 +1,40 @@
-# Project implementation-decisions.yaml - add project-specific tokens here. Do not edit tied-bundle/.
-{}
+IMPL-SBG_CLASSIFY:
+  detail_file: "implementation-decisions/IMPL-SBG_CLASSIFY.yaml"
+  name: "Path classify"
+  status: "Active"
+IMPL-SBG_CLI_ENTRY:
+  detail_file: "implementation-decisions/IMPL-SBG_CLI_ENTRY.yaml"
+  name: "CLI entry"
+  status: "Active"
+IMPL-SBG_CONFIG_LOAD:
+  detail_file: "implementation-decisions/IMPL-SBG_CONFIG_LOAD.yaml"
+  name: "Config load"
+  status: "Active"
+IMPL-SBG_GIT_EXCLUDE:
+  detail_file: "implementation-decisions/IMPL-SBG_GIT_EXCLUDE.yaml"
+  name: "Git info exclude"
+  status: "Active"
+IMPL-SBG_LAUNCHAGENT_INSTALL:
+  detail_file: "implementation-decisions/IMPL-SBG_LAUNCHAGENT_INSTALL.yaml"
+  name: "LaunchAgent install"
+  status: "Active"
+IMPL-SBG_MARKER:
+  detail_file: "implementation-decisions/IMPL-SBG_MARKER.yaml"
+  name: "Spotlight marker I/O"
+  status: "Active"
+IMPL-SBG_ORCHESTRATION:
+  detail_file: "implementation-decisions/IMPL-SBG_ORCHESTRATION.yaml"
+  name: "Orchestration API"
+  status: "Active"
+IMPL-SBG_PERSISTENCE:
+  detail_file: "implementation-decisions/IMPL-SBG_PERSISTENCE.yaml"
+  name: "Ledger and roots persistence"
+  status: "Active"
+IMPL-SBG_RULES:
+  detail_file: "implementation-decisions/IMPL-SBG_RULES.yaml"
+  name: "Exclusion rules"
+  status: "Active"
+IMPL-SBG_SWEEP_WALK:
+  detail_file: "implementation-decisions/IMPL-SBG_SWEEP_WALK.yaml"
+  name: "Sweep walk collector"
+  status: "Active"

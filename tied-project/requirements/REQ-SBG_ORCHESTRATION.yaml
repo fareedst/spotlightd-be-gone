@@ -1,0 +1,21 @@
+REQ-SBG_ORCHESTRATION:
+  category: "Functional"
+  description: "Coordinate sweep, resweep, status, list, unmark, and forget-root using config, ledger, and rules."
+  name: "Sweep orchestration"
+  priority: "P0"
+  rationale:
+    benefits:
+      - "Composable workflows"
+    problems_solved:
+      - "Duplicated wiring"
+    why: "Single library surface for CLI and tests"
+  related_requirements:
+    depends_on:
+      - "REQ-SBG_BROWNFIELD_PROMOTION"
+      - "REQ-SBG_PERSISTENCE"
+      - "REQ-SBG_SWEEP_PRUNE"
+  satisfaction_criteria:
+    - criterion: "sweep and resweep apply or dry-run per flags"
+  status: "Implemented"
+  validation_criteria:
+    - method: "orchestration.rs and integration tests"

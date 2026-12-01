@@ -1,0 +1,20 @@
+REQ-SBG_SWEEP_PRUNE:
+  category: "Functional"
+  description: "Walk sweep roots, collect hits, prune excluded subtrees per classification."
+  name: "Directory sweep and prune"
+  priority: "P0"
+  rationale:
+    benefits:
+      - "Bounded traversal"
+    problems_solved:
+      - "Manual tree walks"
+    why: "Find candidate directories efficiently"
+  related_requirements:
+    depends_on:
+      - "REQ-SBG_BROWNFIELD_PROMOTION"
+      - "REQ-SBG_CLASSIFICATION"
+  satisfaction_criteria:
+    - criterion: "collect returns hits for matching paths under root"
+  status: "Implemented"
+  validation_criteria:
+    - method: "sweep.rs and integration sweep tests"

@@ -1,0 +1,77 @@
+{
+  "schema_version": "verification-evidence-manifest.v1",
+  "request_token": "REQ-SBG_BROWNFIELD_PROMOTION",
+  "run_id": "sbg-brownfield-verify-2026-12-01",
+  "generated_at": "2026-12-01T23:36:30.987Z",
+  "commit": "0bb67784552179ea04ba2d2e679c48b913b2a9ef",
+  "environment": {
+    "project_root": "/Users/fareed/Documents/dev/rust/spotlightd-be-gone",
+    "rustc_toolchain": "1.96.0-aarch64-apple-darwin",
+    "HOME": "/Users/fareed"
+  },
+  "command_results": [
+    {
+      "id": "make-ci",
+      "command": [
+        "make",
+        "ci"
+      ],
+      "cwd": "/Users/fareed/Documents/dev/rust/spotlightd-be-gone",
+      "exit_code": 0,
+      "result": "passed",
+      "duration_ms": 844,
+      "threshold": "exit 0; fmt + clippy -D warnings + 40 tests",
+      "artifacts": [
+        "tied-project/working/REQ-SBG_BROWNFIELD_PROMOTION/evidence/commands/make-ci/make-ci.stdout.txt",
+        "tied-project/working/REQ-SBG_BROWNFIELD_PROMOTION/evidence/commands/make-ci/make-ci.stderr.txt"
+      ]
+    }
+  ],
+  "quality_rows": [
+    {
+      "id": "Q-001",
+      "attribute": "baseline-functional",
+      "applicability": "applicable",
+      "rationale": "Brownfield promotion; workspace regression gate",
+      "evidence_method": "automated",
+      "command_or_test": "make ci",
+      "threshold": "exit 0",
+      "result": "passed",
+      "owner": "build-plan",
+      "limitation": "MSRV 1.96 via explicit PATH in isolated runner",
+      "waiver": {
+        "required": false
+      }
+    }
+  ],
+  "covered_tokens": [
+    "REQ-SBG_MARKER_EXCLUSION",
+    "REQ-SBG_CLASSIFICATION",
+    "REQ-SBG_SWEEP_PRUNE",
+    "REQ-SBG_PERSISTENCE",
+    "REQ-SBG_GIT_LOCAL_EXCLUDE",
+    "REQ-SBG_CLI_SURFACE",
+    "REQ-SBG_USER_CONFIG",
+    "REQ-SBG_ORCHESTRATION",
+    "REQ-SBG_AUTOMATED_VERIFICATION",
+    "REQ-SBG_TIED_CLIENT_BOUNDARY",
+    "REQ-SBG_BROWNFIELD_PROMOTION",
+    "IMPL-SBG_CLASSIFY",
+    "IMPL-SBG_RULES",
+    "IMPL-SBG_PERSISTENCE",
+    "IMPL-SBG_SWEEP_WALK",
+    "IMPL-SBG_MARKER",
+    "IMPL-SBG_GIT_EXCLUDE",
+    "IMPL-SBG_ORCHESTRATION",
+    "IMPL-SBG_CONFIG_LOAD",
+    "IMPL-SBG_CLI_ENTRY"
+  ],
+  "proof_boundaries": [
+    "Rust workspace only; no live Spotlight/launchctl",
+    "TIED consistency validated separately"
+  ],
+  "human_decisions": {
+    "references": [],
+    "stored_separately": true
+  }
+}

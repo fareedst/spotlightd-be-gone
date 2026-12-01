@@ -1,0 +1,19 @@
+REQ-SBG_LAUNCHAGENT:
+  category: "Functional"
+  description: "Install and uninstall a user LaunchAgent for periodic resweep (deferred: plist generation only unit-tested)."
+  name: "LaunchAgent install"
+  priority: "P2"
+  rationale:
+    benefits:
+      - "Background operation"
+    problems_solved:
+      - "Manual resweep"
+    why: "Hands-off maintenance on macOS"
+  related_requirements:
+    depends_on:
+      - "REQ-SBG_BROWNFIELD_PROMOTION"
+  satisfaction_criteria:
+    - criterion: "install writes plist and load succeeds on macOS (deferred acceptance)"
+  status: "Planned"
+  validation_criteria:
+    - method: "plist_xml unit test only until live install verified"

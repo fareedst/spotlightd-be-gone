@@ -1,0 +1,19 @@
+REQ-SBG_USER_CONFIG:
+  category: "Functional"
+  description: "Load TOML config for sweep roots, rules, and state paths under user home."
+  name: "User configuration"
+  priority: "P1"
+  rationale:
+    benefits:
+      - "Per-user deployment"
+    problems_solved:
+      - "Hard-coded paths"
+    why: "Configurable targets without rebuild"
+  related_requirements:
+    depends_on:
+      - "REQ-SBG_BROWNFIELD_PROMOTION"
+  satisfaction_criteria:
+    - criterion: "config loads defaults and overrides from file"
+  status: "Implemented"
+  validation_criteria:
+    - method: "config.rs unit tests"

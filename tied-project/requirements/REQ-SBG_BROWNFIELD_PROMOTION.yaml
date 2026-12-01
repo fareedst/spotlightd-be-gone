@@ -1,0 +1,7 @@
+REQ-SBG_BROWNFIELD_PROMOTION:
+  acceptance_criteria:
+    - "All SBG product REQ/ARCH/IMPL tokens exist with traceability"
+    - "Deferred domains recorded as traceable stubs"
+    - "tied_validate_consistency passes"
+  description: "Parent requirement elevating EDPC claims and existing sbg implementation into tied-project indexes."
+  title: "Brownfield V+R+A+I promotion"

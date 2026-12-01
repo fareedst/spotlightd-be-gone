@@ -1,0 +1,19 @@
+REQ-SBG_CLASSIFICATION:
+  category: "Functional"
+  description: "Classify paths as exclude, prune, or pass using rule sets."
+  name: "Path classification"
+  priority: "P0"
+  rationale:
+    benefits:
+      - "Testable classification"
+    problems_solved:
+      - "Ad-hoc path checks"
+    why: "Drive sweep and marker decisions consistently"
+  related_requirements:
+    depends_on:
+      - "REQ-SBG_BROWNFIELD_PROMOTION"
+  satisfaction_criteria:
+    - criterion: "classify returns verdict for paths matching rules"
+  status: "Implemented"
+  validation_criteria:
+    - method: "sbg-core classify tests"

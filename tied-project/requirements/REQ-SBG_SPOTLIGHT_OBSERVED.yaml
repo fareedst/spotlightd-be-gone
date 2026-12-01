@@ -1,0 +1,20 @@
+REQ-SBG_SPOTLIGHT_OBSERVED:
+  category: "Non-Functional"
+  description: "Verify marker effect via mdutil or Spotlight APIs (deferred; EDPC gap)."
+  name: "Live Spotlight observation"
+  priority: "P3"
+  rationale:
+    benefits:
+      - "Production confidence"
+    problems_solved:
+      - "Marker-only static assurance"
+    why: "End-to-end proof on real macOS"
+  related_requirements:
+    depends_on:
+      - "REQ-SBG_BROWNFIELD_PROMOTION"
+      - "REQ-SBG_MARKER_EXCLUSION"
+  satisfaction_criteria:
+    - criterion: "Observed indexing state changes after mark (deferred)"
+  status: "Planned"
+  validation_criteria:
+    - method: "manual or integration observe test (not implemented)"

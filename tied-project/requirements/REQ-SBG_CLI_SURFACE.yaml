@@ -1,0 +1,19 @@
+REQ-SBG_CLI_SURFACE:
+  category: "Functional"
+  description: "Expose sweep, resweep, status, list, unmark, forget-root via clap CLI."
+  name: "CLI commands"
+  priority: "P0"
+  rationale:
+    benefits:
+      - "Scriptable maintenance"
+    problems_solved:
+      - "No programmatic control"
+    why: "Operator entry point"
+  related_requirements:
+    depends_on:
+      - "REQ-SBG_BROWNFIELD_PROMOTION"
+  satisfaction_criteria:
+    - criterion: "CLI parses subcommands and invokes orchestration"
+  status: "Implemented"
+  validation_criteria:
+    - method: "cli_smoke integration test"

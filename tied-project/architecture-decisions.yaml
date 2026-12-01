@@ -1,2 +1,28 @@
-# Project architecture-decisions.yaml - add project-specific tokens here. Do not edit tied-bundle/.
-{}
+ARCH-SBG_CLI_LIBRARY_SPLIT:
+  detail_file: "architecture-decisions/ARCH-SBG_CLI_LIBRARY_SPLIT.yaml"
+  name: "CLI vs library split"
+  status: "Active"
+ARCH-SBG_CORE_PURE:
+  detail_file: "architecture-decisions/ARCH-SBG_CORE_PURE.yaml"
+  name: "Pure core boundary"
+  status: "Active"
+ARCH-SBG_MACOS_INTEGRATION:
+  detail_file: "architecture-decisions/ARCH-SBG_MACOS_INTEGRATION.yaml"
+  name: "macOS integration"
+  status: "Active"
+ARCH-SBG_ORCHESTRATION:
+  detail_file: "architecture-decisions/ARCH-SBG_ORCHESTRATION.yaml"
+  name: "Orchestration layer"
+  status: "Active"
+ARCH-SBG_TIED_CLIENT_LAYOUT:
+  detail_file: "architecture-decisions/ARCH-SBG_TIED_CLIENT_LAYOUT.yaml"
+  name: "TIED client tree"
+  status: "Active"
+ARCH-SBG_USER_STATE_LAYOUT:
+  detail_file: "architecture-decisions/ARCH-SBG_USER_STATE_LAYOUT.yaml"
+  name: "User state paths"
+  status: "Active"
+ARCH-SBG_WORKSPACE:
+  detail_file: "architecture-decisions/ARCH-SBG_WORKSPACE.yaml"
+  name: "Rust workspace layout"
+  status: "Active"

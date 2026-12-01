@@ -1,0 +1,21 @@
+ARCH-SBG_CORE_PURE:
+  cross_references:
+    - "REQ-SBG_CLASSIFICATION"
+    - "REQ-SBG_PERSISTENCE"
+    - "REQ-SBG_SWEEP_PRUNE"
+  decision: "Classification, rules, ledger, and roots live in sbg-core without filesystem side effects in classify/rules."
+  implementation_approach:
+    details:
+      - "classify.rs"
+      - "ledger.rs"
+      - "roots.rs"
+      - "rules.rs"
+    summary: "sbg-core crate modules"
+  name: "Pure core boundary"
+  rationale:
+    benefits:
+      - "Deterministic tests"
+    problems_solved:
+      - "I/O in logic"
+    why: "Unit-test domain without temp dirs where possible"
+  status: "Active"

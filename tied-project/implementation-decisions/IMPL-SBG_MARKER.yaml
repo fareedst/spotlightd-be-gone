@@ -1,0 +1,20 @@
+IMPL-SBG_MARKER:
+  code_locations:
+    files:
+      - description: "mark, unmark, marker_path"
+        path: "crates/sbg/src/marker.rs"
+  cross_references:
+    - "ARCH-SBG_MACOS_INTEGRATION"
+    - "REQ-SBG_MARKER_EXCLUSION"
+  decision: "mark/unmark write .metadata_never_index under target directory."
+  implementation_approach:
+    details:
+      - "Updates ledger on unmark"
+    summary: "macOS marker file operations"
+  metadata:
+    last_updated:
+      author: "build-plan"
+      date: "2026-12-01"
+      reason: "Brownfield retrofit"
+  name: "Spotlight marker I/O"
+  status: "Active"

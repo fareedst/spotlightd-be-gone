@@ -1,0 +1,16 @@
+IMPL-SBG_LAUNCHAGENT_INSTALL:
+  code_locations:
+    files:
+      - description: "plist_xml, install, uninstall"
+        path: "crates/sbg/src/install.rs"
+  cross_references:
+    - "ARCH-SBG_MACOS_INTEGRATION"
+    - "REQ-SBG_LAUNCHAGENT"
+  decision: "plist_xml builds agent XML; install/uninstall write LaunchAgents path (partially deferred)."
+  metadata:
+    last_updated:
+      author: "build-plan"
+      date: "2026-12-01"
+      reason: "Brownfield retrofit"
+  name: "LaunchAgent install"
+  status: "Active"

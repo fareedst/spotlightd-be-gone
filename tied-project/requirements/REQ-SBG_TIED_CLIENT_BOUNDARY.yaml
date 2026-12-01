@@ -1,0 +1,19 @@
+REQ-SBG_TIED_CLIENT_BOUNDARY:
+  category: "Immutable"
+  description: "Product traceability lives under tied-project/; methodology under tied-bundle/ read-only."
+  name: "TIED client layout boundary"
+  priority: "P1"
+  rationale:
+    benefits:
+      - "Clear ownership"
+    problems_solved:
+      - "Methodology pollution"
+    why: "TIED install and MCP write isolation"
+  related_requirements:
+    depends_on:
+      - "REQ-SBG_BROWNFIELD_PROMOTION"
+  satisfaction_criteria:
+    - criterion: "SBG tokens only in tied-project indexes"
+  status: "Implemented"
+  validation_criteria:
+    - method: "EDPC CL-TIED-001/002 static review"

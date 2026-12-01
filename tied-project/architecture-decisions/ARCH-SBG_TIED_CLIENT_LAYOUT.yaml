@@ -1,0 +1,18 @@
+ARCH-SBG_TIED_CLIENT_LAYOUT:
+  cross_references:
+    - "REQ-SBG_BROWNFIELD_PROMOTION"
+    - "REQ-SBG_TIED_CLIENT_BOUNDARY"
+  decision: "Product REQ/ARCH/IMPL under tied-project/; inherited methodology in tied-bundle/ untouched."
+  implementation_approach:
+    details:
+      - "project-identity.v1.yaml"
+      - "working/REQ-SBG_BROWNFIELD_PROMOTION"
+    summary: "Brownfield promotion populates tied-project indexes only"
+  name: "TIED client tree"
+  rationale:
+    benefits:
+      - "MCP write safety"
+    problems_solved:
+      - "Mixed ownership"
+    why: "TIED install contract"
+  status: "Active"

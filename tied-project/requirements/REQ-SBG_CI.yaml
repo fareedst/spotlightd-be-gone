@@ -1,0 +1,20 @@
+REQ-SBG_CI:
+  category: "Non-Functional"
+  description: "GitHub Actions or equivalent running make ci on push (deferred; local make ci only)."
+  name: "Hosted CI workflow"
+  priority: "P2"
+  rationale:
+    benefits:
+      - "Contributor guardrails"
+    problems_solved:
+      - "Local-only checks"
+    why: "Shared verification on every PR"
+  related_requirements:
+    depends_on:
+      - "REQ-SBG_AUTOMATED_VERIFICATION"
+      - "REQ-SBG_BROWNFIELD_PROMOTION"
+  satisfaction_criteria:
+    - criterion: "Workflow runs make ci on default branch (deferred)"
+  status: "Planned"
+  validation_criteria:
+    - method: "CI green badge (not configured)"

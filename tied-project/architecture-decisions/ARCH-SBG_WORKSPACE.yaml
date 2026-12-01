@@ -1,0 +1,17 @@
+ARCH-SBG_WORKSPACE:
+  cross_references:
+    - "REQ-SBG_AUTOMATED_VERIFICATION"
+    - "REQ-SBG_BROWNFIELD_PROMOTION"
+  decision: "Two crates: sbg-core (pure logic) and sbg (CLI + orchestration); MSRV pinned in rust-toolchain.toml."
+  implementation_approach:
+    details:
+      - "make ci runs fmt, clippy, test"
+    summary: "Workspace Cargo.toml with crates/sbg-core and crates/sbg"
+  name: "Rust workspace layout"
+  rationale:
+    benefits:
+      - "Faster core tests"
+    problems_solved:
+      - "Monolithic binary"
+    why: "Separate testable core from I/O shell"
+  status: "Active"

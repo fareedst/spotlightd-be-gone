@@ -1,0 +1,18 @@
+ARCH-SBG_USER_STATE_LAYOUT:
+  cross_references:
+    - "REQ-SBG_PERSISTENCE"
+    - "REQ-SBG_USER_CONFIG"
+  decision: "Config, ledger, and root registry under ~/.config/spotlightd-be-gone (via config.rs helpers)."
+  implementation_approach:
+    details:
+      - "default_config_path"
+      - "state_dir"
+    summary: "config.rs path helpers + TOML"
+  name: "User state paths"
+  rationale:
+    benefits:
+      - "Multi-invocation continuity"
+    problems_solved:
+      - "CWD-dependent state"
+    why: "Predictable state location on macOS"
+  status: "Active"

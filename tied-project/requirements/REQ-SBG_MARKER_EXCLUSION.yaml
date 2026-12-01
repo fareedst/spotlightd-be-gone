@@ -1,0 +1,20 @@
+REQ-SBG_MARKER_EXCLUSION:
+  category: "Functional"
+  description: "Mark directories so macOS Spotlight indexes them via .metadata_never_index."
+  name: "Spotlight marker exclusion"
+  priority: "P0"
+  rationale:
+    benefits:
+      - "Predictable disk and CPU use"
+    problems_solved:
+      - "Spotlight indexing build artifacts"
+    why: "Reduce indexing load on dev trees"
+  related_requirements:
+    depends_on:
+      - "REQ-SBG_BROWNFIELD_PROMOTION"
+  satisfaction_criteria:
+    - criterion: "mark creates marker file under target directory"
+  status: "Implemented"
+  validation_criteria:
+    - coverage: "mark/unmark paths"
+      method: "unit tests in marker.rs"

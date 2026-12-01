@@ -1,0 +1,20 @@
+ARCH-SBG_MACOS_INTEGRATION:
+  cross_references:
+    - "REQ-SBG_GIT_LOCAL_EXCLUDE"
+    - "REQ-SBG_LAUNCHAGENT"
+    - "REQ-SBG_MARKER_EXCLUSION"
+  decision: "marker.rs, gitignore.rs, install.rs encapsulate platform-specific file and LaunchAgent behavior."
+  implementation_approach:
+    details:
+      - "gitignore"
+      - "install"
+      - "marker"
+    summary: "Platform modules in sbg crate"
+  name: "macOS integration"
+  rationale:
+    benefits:
+      - "Clear extension point"
+    problems_solved:
+      - "Platform leakage into core"
+    why: "Isolate non-portable code"
+  status: "Active"
